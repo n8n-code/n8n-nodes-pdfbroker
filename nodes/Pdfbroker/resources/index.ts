@@ -1,0 +1,1 @@
+export { pdfDescription } from './pdf';
