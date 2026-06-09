@@ -9,14 +9,14 @@ export const pdfDescription: INodeProperties[] = [
 			"displayOptions": {
 				"show": {
 					"resource": [
-						"Pdf"
+						"PDF"
 					]
 				}
 			},
 			"options": [
 				{
-					"name": "GET Api Pdf",
-					"value": "GET Api Pdf",
+					"name": "GET API PDF",
+					"value": "GET API PDF",
 					"action": "Basic method to verify api is up and running",
 					"description": "Basic method to verify api is up and running",
 					"routing": {
@@ -27,8 +27,8 @@ export const pdfDescription: INodeProperties[] = [
 					}
 				},
 				{
-					"name": "POST Api Pdf Pdfconcat",
-					"value": "POST Api Pdf Pdfconcat",
+					"name": "POST API PDF Pdfconcat",
+					"value": "POST API PDF Pdfconcat",
 					"action": "Concatenate multiple pdf files into single pdf file..",
 					"description": "Concatenate multiple pdf files into single pdf file..",
 					"routing": {
@@ -39,8 +39,8 @@ export const pdfDescription: INodeProperties[] = [
 					}
 				},
 				{
-					"name": "POST Api Pdf Pdftoimage",
-					"value": "POST Api Pdf Pdftoimage",
+					"name": "POST API PDF Pdftoimage",
+					"value": "POST API PDF Pdftoimage",
 					"action": "Generate an image of to provided pdf file",
 					"description": "Generate an image of to provided pdf file",
 					"routing": {
@@ -51,8 +51,8 @@ export const pdfDescription: INodeProperties[] = [
 					}
 				},
 				{
-					"name": "POST Api Pdf Pdfwritestring",
-					"value": "POST Api Pdf Pdfwritestring",
+					"name": "POST API PDF Pdfwritestring",
+					"value": "POST API PDF Pdfwritestring",
 					"action": "Write text on a page in a pdf document.",
 					"description": "Write text on a page in a pdf document.",
 					"routing": {
@@ -63,8 +63,8 @@ export const pdfDescription: INodeProperties[] = [
 					}
 				},
 				{
-					"name": "POST Api Pdf Wkhtmltopdf",
-					"value": "POST Api Pdf Wkhtmltopdf",
+					"name": "POST API PDF Wkhtmltopdf",
+					"value": "POST API PDF Wkhtmltopdf",
 					"action": "Generate pdf file from url using the excellent tool wkhtmltopdf.",
 					"description": "Generate pdf file from url using the excellent tool wkhtmltopdf.",
 					"routing": {
@@ -75,8 +75,8 @@ export const pdfDescription: INodeProperties[] = [
 					}
 				},
 				{
-					"name": "POST Api Pdf Xslfo",
-					"value": "POST Api Pdf Xslfo",
+					"name": "POST API PDF Xslfo",
+					"value": "POST API PDF Xslfo",
 					"action": "Create pdf-file from complete XSL-FO document.",
 					"description": "Create pdf-file from complete XSL-FO document.",
 					"routing": {
@@ -87,8 +87,8 @@ export const pdfDescription: INodeProperties[] = [
 					}
 				},
 				{
-					"name": "POST Api Pdf Xslfowithtransform",
-					"value": "POST Api Pdf Xslfowithtransform",
+					"name": "POST API PDF Xslfowithtransform",
+					"value": "POST API PDF Xslfowithtransform",
 					"action": "Create pdf-file from transforming xml document with Xsl-Fo transform document.",
 					"description": "Create pdf-file from transforming xml document with Xsl-Fo transform document.",
 					"routing": {
@@ -112,10 +112,10 @@ export const pdfDescription: INodeProperties[] = [
 			"displayOptions": {
 				"show": {
 					"resource": [
-						"Pdf"
+						"PDF"
 					],
 					"operation": [
-						"GET Api Pdf"
+						"GET API PDF"
 					]
 				}
 			}
@@ -131,16 +131,16 @@ export const pdfDescription: INodeProperties[] = [
 			"displayOptions": {
 				"show": {
 					"resource": [
-						"Pdf"
+						"PDF"
 					],
 					"operation": [
-						"POST Api Pdf Pdfconcat"
+						"POST API PDF Pdfconcat"
 					]
 				}
 			}
 		},
 		{
-			"displayName": "Pdf Documents As Base 64 String",
+			"displayName": "PDF Documents As Base 64 String",
 			"name": "PdfDocumentsAsBase64String",
 			"type": "json",
 			"default": "[\n  null\n]",
@@ -156,10 +156,10 @@ export const pdfDescription: INodeProperties[] = [
 			"displayOptions": {
 				"show": {
 					"resource": [
-						"Pdf"
+						"PDF"
 					],
 					"operation": [
-						"POST Api Pdf Pdfconcat"
+						"POST API PDF Pdfconcat"
 					]
 				}
 			}
@@ -175,10 +175,10 @@ export const pdfDescription: INodeProperties[] = [
 			"displayOptions": {
 				"show": {
 					"resource": [
-						"Pdf"
+						"PDF"
 					],
 					"operation": [
-						"POST Api Pdf Pdftoimage"
+						"POST API PDF Pdftoimage"
 					]
 				}
 			}
@@ -199,16 +199,16 @@ export const pdfDescription: INodeProperties[] = [
 			"displayOptions": {
 				"show": {
 					"resource": [
-						"Pdf"
+						"PDF"
 					],
 					"operation": [
-						"POST Api Pdf Pdftoimage"
+						"POST API PDF Pdftoimage"
 					]
 				}
 			}
 		},
 		{
-			"displayName": "Pdf File Base 64 String",
+			"displayName": "PDF File Base 64 String",
 			"name": "PdfFileBase64String",
 			"type": "string",
 			"default": "",
@@ -224,10 +224,10 @@ export const pdfDescription: INodeProperties[] = [
 			"displayOptions": {
 				"show": {
 					"resource": [
-						"Pdf"
+						"PDF"
 					],
 					"operation": [
-						"POST Api Pdf Pdftoimage"
+						"POST API PDF Pdftoimage"
 					]
 				}
 			}
@@ -243,10 +243,10 @@ export const pdfDescription: INodeProperties[] = [
 			"displayOptions": {
 				"show": {
 					"resource": [
-						"Pdf"
+						"PDF"
 					],
 					"operation": [
-						"POST Api Pdf Pdfwritestring"
+						"POST API PDF Pdfwritestring"
 					]
 				}
 			}
@@ -268,10 +268,10 @@ export const pdfDescription: INodeProperties[] = [
 			"displayOptions": {
 				"show": {
 					"resource": [
-						"Pdf"
+						"PDF"
 					],
 					"operation": [
-						"POST Api Pdf Pdfwritestring"
+						"POST API PDF Pdfwritestring"
 					]
 				}
 			}
@@ -293,16 +293,16 @@ export const pdfDescription: INodeProperties[] = [
 			"displayOptions": {
 				"show": {
 					"resource": [
-						"Pdf"
+						"PDF"
 					],
 					"operation": [
-						"POST Api Pdf Pdfwritestring"
+						"POST API PDF Pdfwritestring"
 					]
 				}
 			}
 		},
 		{
-			"displayName": "Pdf File Base 64 String",
+			"displayName": "PDF File Base 64 String",
 			"name": "PdfFileBase64String",
 			"type": "string",
 			"default": "",
@@ -318,10 +318,10 @@ export const pdfDescription: INodeProperties[] = [
 			"displayOptions": {
 				"show": {
 					"resource": [
-						"Pdf"
+						"PDF"
 					],
 					"operation": [
-						"POST Api Pdf Pdfwritestring"
+						"POST API PDF Pdfwritestring"
 					]
 				}
 			}
@@ -337,16 +337,16 @@ export const pdfDescription: INodeProperties[] = [
 			"displayOptions": {
 				"show": {
 					"resource": [
-						"Pdf"
+						"PDF"
 					],
 					"operation": [
-						"POST Api Pdf Wkhtmltopdf"
+						"POST API PDF Wkhtmltopdf"
 					]
 				}
 			}
 		},
 		{
-			"displayName": "Html Base 64 String",
+			"displayName": "HTML Base 64 String",
 			"name": "HtmlBase64String",
 			"type": "string",
 			"default": "",
@@ -362,10 +362,10 @@ export const pdfDescription: INodeProperties[] = [
 			"displayOptions": {
 				"show": {
 					"resource": [
-						"Pdf"
+						"PDF"
 					],
 					"operation": [
-						"POST Api Pdf Wkhtmltopdf"
+						"POST API PDF Wkhtmltopdf"
 					]
 				}
 			}
@@ -387,16 +387,16 @@ export const pdfDescription: INodeProperties[] = [
 			"displayOptions": {
 				"show": {
 					"resource": [
-						"Pdf"
+						"PDF"
 					],
 					"operation": [
-						"POST Api Pdf Wkhtmltopdf"
+						"POST API PDF Wkhtmltopdf"
 					]
 				}
 			}
 		},
 		{
-			"displayName": "Url",
+			"displayName": "URL",
 			"name": "Url",
 			"type": "string",
 			"default": "",
@@ -412,16 +412,16 @@ export const pdfDescription: INodeProperties[] = [
 			"displayOptions": {
 				"show": {
 					"resource": [
-						"Pdf"
+						"PDF"
 					],
 					"operation": [
-						"POST Api Pdf Wkhtmltopdf"
+						"POST API PDF Wkhtmltopdf"
 					]
 				}
 			}
 		},
 		{
-			"displayName": "Wk Html To Pdf Arguments",
+			"displayName": "Wk HTML To PDF Arguments",
 			"name": "WkHtmlToPdfArguments",
 			"type": "json",
 			"default": "{}",
@@ -437,10 +437,10 @@ export const pdfDescription: INodeProperties[] = [
 			"displayOptions": {
 				"show": {
 					"resource": [
-						"Pdf"
+						"PDF"
 					],
 					"operation": [
-						"POST Api Pdf Wkhtmltopdf"
+						"POST API PDF Wkhtmltopdf"
 					]
 				}
 			}
@@ -456,10 +456,10 @@ export const pdfDescription: INodeProperties[] = [
 			"displayOptions": {
 				"show": {
 					"resource": [
-						"Pdf"
+						"PDF"
 					],
 					"operation": [
-						"POST Api Pdf Xslfo"
+						"POST API PDF Xslfo"
 					]
 				}
 			}
@@ -481,10 +481,10 @@ export const pdfDescription: INodeProperties[] = [
 			"displayOptions": {
 				"show": {
 					"resource": [
-						"Pdf"
+						"PDF"
 					],
 					"operation": [
-						"POST Api Pdf Xslfo"
+						"POST API PDF Xslfo"
 					]
 				}
 			}
@@ -506,10 +506,10 @@ export const pdfDescription: INodeProperties[] = [
 			"displayOptions": {
 				"show": {
 					"resource": [
-						"Pdf"
+						"PDF"
 					],
 					"operation": [
-						"POST Api Pdf Xslfo"
+						"POST API PDF Xslfo"
 					]
 				}
 			}
@@ -531,10 +531,10 @@ export const pdfDescription: INodeProperties[] = [
 			"displayOptions": {
 				"show": {
 					"resource": [
-						"Pdf"
+						"PDF"
 					],
 					"operation": [
-						"POST Api Pdf Xslfo"
+						"POST API PDF Xslfo"
 					]
 				}
 			}
@@ -550,10 +550,10 @@ export const pdfDescription: INodeProperties[] = [
 			"displayOptions": {
 				"show": {
 					"resource": [
-						"Pdf"
+						"PDF"
 					],
 					"operation": [
-						"POST Api Pdf Xslfowithtransform"
+						"POST API PDF Xslfowithtransform"
 					]
 				}
 			}
@@ -575,10 +575,10 @@ export const pdfDescription: INodeProperties[] = [
 			"displayOptions": {
 				"show": {
 					"resource": [
-						"Pdf"
+						"PDF"
 					],
 					"operation": [
-						"POST Api Pdf Xslfowithtransform"
+						"POST API PDF Xslfowithtransform"
 					]
 				}
 			}
@@ -600,10 +600,10 @@ export const pdfDescription: INodeProperties[] = [
 			"displayOptions": {
 				"show": {
 					"resource": [
-						"Pdf"
+						"PDF"
 					],
 					"operation": [
-						"POST Api Pdf Xslfowithtransform"
+						"POST API PDF Xslfowithtransform"
 					]
 				}
 			}
@@ -625,16 +625,16 @@ export const pdfDescription: INodeProperties[] = [
 			"displayOptions": {
 				"show": {
 					"resource": [
-						"Pdf"
+						"PDF"
 					],
 					"operation": [
-						"POST Api Pdf Xslfowithtransform"
+						"POST API PDF Xslfowithtransform"
 					]
 				}
 			}
 		},
 		{
-			"displayName": "Xml Data Document Base 64 String",
+			"displayName": "XML Data Document Base 64 String",
 			"name": "XmlDataDocumentBase64String",
 			"type": "string",
 			"default": "",
@@ -650,10 +650,10 @@ export const pdfDescription: INodeProperties[] = [
 			"displayOptions": {
 				"show": {
 					"resource": [
-						"Pdf"
+						"PDF"
 					],
 					"operation": [
-						"POST Api Pdf Xslfowithtransform"
+						"POST API PDF Xslfowithtransform"
 					]
 				}
 			}

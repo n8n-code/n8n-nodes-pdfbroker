@@ -8,7 +8,7 @@ import type {
 export class PdfbrokerApi implements ICredentialType {
 	name = 'N8nDevPdfbrokerApi';
 
-	displayName = 'pdfbroker API';
+	displayName = 'Pdfbroker API';
 
 	icon: Icon = { light: 'file:../nodes/Pdfbroker/pdfbroker.svg', dark: 'file:../nodes/Pdfbroker/pdfbroker.dark.svg' };
 
@@ -22,7 +22,7 @@ export class PdfbrokerApi implements ICredentialType {
 			default: '',
 			required: true,
 			placeholder: 'https://api.example.com',
-			description: 'The base URL of your pdfbroker API server',
+			description: 'The base URL of your Pdfbroker API server',
 		},
 		{
 			displayName: 'API Key',

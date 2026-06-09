@@ -13,7 +13,7 @@ Every time you connect n8n to pdfbroker, you waste hours mapping endpoints, defi
 
 **What if connecting n8n to pdfbroker took 5 minutes, not half a day?**
 
-This node gives you **1+ resources** out of the box: **Pdf**: with full CRUD operations, typed parameters, and zero manual configuration.
+This node gives you **1+ resources** out of the box: **PDF**: with full CRUD operations, typed parameters, and zero manual configuration.
 
 ---
 
@@ -53,9 +53,18 @@ That's it. No configuration files. No code. It just works.
 
 ## Resources
 
-| Resource | Operations |
-|----------|------------|
-| Pdf | Get basic method to verify api is up and running, Post concatenate multiple pdf files into single pdf file, Post generate an image of to provided pdf file, Post write text on a page in a pdf document, Post generate pdf file from url using the excellent tool wkhtmltopdf, Post create pdffile from complete xslfo document, Post create pdffile from transforming xml document with xslfo transform document |
+<details>
+<summary><b>PDF</b> (7 operations)</summary>
+
+- Get Basic method to verify API is up and running
+- Post Concatenate multiple PDF files into single PDF file
+- Post Generate an image of to provided PDF file
+- Post Write text on a page in a PDF document
+- Post Generate PDF file from URL using the excellent tool wkhtmltopdf
+- Post Create PDF file from complete XSL FO document
+- Post Create PDF file from transforming XML document with Xsl Fo transform document
+
+</details>
 
 ---
 

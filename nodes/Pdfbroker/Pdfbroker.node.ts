@@ -3,14 +3,14 @@ import { pdfDescription } from './resources/pdf';
 
 export class Pdfbroker implements INodeType {
 	description: INodeTypeDescription = {
-		displayName: 'pdfbroker',
+		displayName: 'Pdfbroker',
 		name: 'N8nDevPdfbroker',
 		icon: { light: 'file:./pdfbroker.svg', dark: 'file:./pdfbroker.dark.svg' },
 		group: ['input'],
 		version: 1,
 		subtitle: '={{\$parameter["operation"] + ": " + \$parameter["resource"]}}',
 		description: 'PdfBroker.io is an api for creating pdf files from Xsl-Fo or Html and other useful pdf utilities',
-		defaults: { name: 'pdfbroker' },
+		defaults: { name: 'Pdfbroker' },
 		usableAsTool: true,
 		inputs: [NodeConnectionTypes.Main],
 		outputs: [NodeConnectionTypes.Main],
@@ -35,8 +35,8 @@ export class Pdfbroker implements INodeType {
 			"noDataExpression": true,
 			"options": [
 				{
-					"name": "Pdf",
-					"value": "Pdf",
+					"name": "PDF",
+					"value": "PDF",
 					"description": ""
 				}
 			],
